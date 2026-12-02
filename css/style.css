@@ -1,0 +1,330 @@
+/* Fonts. @import has to be the very first thing in the file. */
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Quicksand:wght@500;600;700&display=swap');
+
+/* pokadot backround take from https://dev.to/clairecodes/how-to-create-a-polka-dot-background-with-css-23m0 */
+
+
+html{
+  min-height:100%;
+  padding:28px 16px;
+  background-color:#bf0b6e;
+  background-image:radial-gradient(circle,#fff 3px,transparent 3.5px);
+  background-size:30px 30px;
+  
+}
+
+body {
+  max-width: 60%;
+  margin-inline: auto;
+  font-family: 'Quicksand', system-ui, sans-serif;
+  font-weight: 600;
+  color: #674E56;
+  background: #FDEAF1;
+  border: 10px solid #F9D3E0;
+  border-radius: 30px;
+  box-shadow: 0 10px 0 #0000000d;
+  padding: 28px 24px;
+  overflow: scroll;
+  cursor: url('/images/cursor_f.png'), pointer;
+}
+
+
+header,nav,.content,.sidebar,footer {
+  margin-bottom: 28px;
+}
+
+footer {
+  margin-bottom: 0;
+}
+
+
+h1 {
+  font-size: 30px;
+  margin-bottom: 12px;
+  line-height: 1.2;
+  align-items: center;
+}
+
+h2 {
+  margin-bottom: 8px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+
+nav a {
+  display: inline-block;
+  margin-right: 16px;
+  padding: 4px 0;
+  
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+  justify-content: center;
+}
+
+nav a {
+  padding: 8px 18px;
+  border-radius: 9999px;   
+  background: #F9D3E0;
+  color: #674E56;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background 0.2s, color 0.2s;
+}
+
+nav a:hover,nav a:focus {
+  background: #F7A8C8;
+  color: #FFFFFF;
+}
+
+img {
+  width: 100%;
+  object-fit: cover;
+  display: block;      
+
+}
+
+.muse_image_main {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  display: block;      
+  border-radius: 16px; 
+  margin-bottom: 28px;
+}
+
+
+.video-wrapper {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.video-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.member-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+
+.member-card {
+  display: block;
+  perspective: 1000px;
+  aspect-ratio: 4 / 5;
+  background: #F9D3E0;
+  border-radius: 12px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.member-card:nth-child(odd) {
+  background: #EC4DA5;
+}
+
+.member-card:nth-child(even) {
+  background: #FFFFFF;
+}
+
+/*focus visible lets users tab onto it */
+
+.member-card:focus-visible {
+  outline: 3px solid #C42A80;
+  outline-offset: 3px;
+}
+
+/* flip card technique from https://www.w3schools.com/howto/howto_css_flip_card.asp
+  i changed it for grid sizing, keyboard focus reduced-motion because it wasn't made to do 9 at once */
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s;
+  transform-style: preserve-3d;
+}
+
+.member-card:hover .card-inner,.member-card:focus-visible .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.card-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-back {
+  transform: rotateY(180deg);
+  background: #C42A80;
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.parent {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.photo {
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  align-self: stretch;
+  height: 100%;
+}
+
+.sidephoto {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.text,.facts,.sound {
+  grid-column: 2;
+}
+
+/*list for each girl's information */
+.fact-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.fact-list li {
+  display: grid;
+  align-items: center;
+  column-gap: 14px;
+  padding: 12px 20px;
+  background: #F9D3E0;
+  border-radius: 999px;
+  color: #674E56;
+}
+
+.audioplayer {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 8px;
+}
+.audioplayer img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+button {
+  border:none;
+  cursor: url('/images/listen.png'), pointer;
+}
+
+/*scroll containter w3schools (https://www.w3schools.com/howto/howto_css_image_gallery_scroll.asp)*/
+div.scroll-container {
+  background-color: #F7A8C8;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  padding: 10px;
+}
+
+div.scroll-container img {
+  display: inline-block;
+  width: 50%;
+  height: auto;
+  padding: 10px;
+  box-sizing: border-box;
+  vertical-align: middle;
+}
+/*confetti effects here (https://medium.com/@aleksej.gudkov/how-to-create-a-confetti-css-animation-a-step-by-step-guide-4ef79bf5ce2e) */
+.confetti-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* Prevent interaction */
+  overflow: hidden;
+}
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-100%) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0.8;
+  }
+}
+.confetti-piece {
+  position: absolute;
+  width: 10px;
+  height: 20px;
+  background: var(--confetti-color, #EC4DA5);
+  opacity: 0.9;
+  animation: confetti-fall var(--fall-duration, 4s) linear infinite;
+}
+
+
+/* media queries here */
+
+/* i made it just break to make 1col because i thought the others were ugly */
+
+@media (min-width: 880px) {
+
+.member-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+}
+
+@media (max-width: 980px) {
+
+.audioplayer {
+    grid-template-columns: 1fr;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-inner { transition: none; }
+  .confetti {
+    display: none;
+  }
+}
+
+
+

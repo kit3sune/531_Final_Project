@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>μ Forever</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/x-icon" href="/images/Μ's_logo.png">	
+</head>
+<body>
+
+<header>
+    <h1>Welcome to Eva's Project!</h1>
+</header>
+
+<nav>
+    <a href="home.html" class="current">Home</a>
+    <a href="about.html">About Muse</a>
+    <a href="members.html">Members</a>
+    <a href="favorite.html">Favorite</a>
+</nav>
+
+<div class="container">
+    <section class="content">
+        <h2>What is this project?</h2>
+        <p>I made a fan page for my favorite idol group μ's (Muse). Love Live! is a Japanese multimedia franchise launched in 2010 that centers on teenage girls forming "school idol" groups to sing, dance, and pursue their goals.</p>
+    </section>
+<div>
+ <section class="content">
+<a href="together.html">
+<img src='images/otonokizaka_off.png' onmouseover="this.src='images/otonokizaka_on.png';" onmouseout="this.src='images/otonokizaka_off.png';" />
+</a>
+</section>
+</div>
+<h2> Muse's Popular Songs</h2>
+<p> Press an album to listen in and once you've had enough press again to pause it.</p>
+<div class="audioplayer">
+    <button id="alb1" aria-label="Play Snow Halation">
+      <img src="/images/albums/SnowHalation.png" alt="9 girls dressed in warm clothes in a snowy backround reaching for the viewer">
+</button>
+    <audio id="snowhalation" src="audio/snowhalation.mp3"></audio>
+
+    <button id="alb2"  aria-label="Play Start Dash">
+        <img src="/images/albums/StartDash.png" alt="3 girls dressed on stage singing">
+    </button>
+    <audio id="startdash" src="audio/startdash.mp3"></audio>
+
+    <button id="alb3" aria-label="Play Jump">
+        <img src="/images/albums/Jump.png" alt="9 girls dressed in swimsuits smiling at viewer">
+    </button>
+    <audio id="jump" src="audio/Jump.mp3"></audio>
+
+    <button id="alb4" aria-label="Play Bokura">
+        <img src="/images/albums/Bokura.png" alt="9 girls looking up at the viewer in a field wearing red and black outfits">
+    </button>
+     <audio id="bokura" src="audio/bokura.mp3"></audio>
+
+    <button id="alb5" aria-label="Play No Brand Girls">
+        <img src="/images/albums/No_Brand_Girls 1.png" alt="9 girls on a sparkling stage excited at the viewer">
+    </button>
+     <audio id="nobrand" src="audio/nobrand.mp3"></audio>
+</div>
+
+
+<script src="js/albums.js"></script>
+</body>
+</html>
+
