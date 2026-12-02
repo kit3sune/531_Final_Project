@@ -25,7 +25,7 @@ body {
   box-shadow: 0 10px 0 #0000000d;
   padding: 28px 24px;
   overflow: scroll;
-  cursor: url('/images/cursor_f.png'), pointer;
+  cursor: url('images/cursor_f.png'), pointer;
 }
 
 
@@ -250,7 +250,7 @@ img {
 
 button {
   border:none;
-  cursor: url('/images/listen.png'), pointer;
+  cursor: url('images/listen.png'), pointer;
 }
 
 /*scroll containter w3schools (https://www.w3schools.com/howto/howto_css_image_gallery_scroll.asp)*/
