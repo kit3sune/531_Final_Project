@@ -29,12 +29,15 @@ body {
 }
 
 
-header,nav,.content,.sidebar,footer {
+header,nav,.content {
   margin-bottom: 28px;
 }
 
-footer {
+footer p {
+  margin-top:28px;
   margin-bottom: 0;
+  color: #bf0b6e;
+  text-align: center;
 }
 
 
@@ -80,7 +83,7 @@ nav a {
 
 nav a:hover,nav a:focus {
   background: #F7A8C8;
-  color: #FFFFFF;
+  color: #674E56;
 }
 
 img {
@@ -320,10 +323,10 @@ div.scroll-container img {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  
   .card-inner { transition: none; }
-  .confetti {
-    display: none;
-  }
+  .confetti-piece { animation: none; display: none; } 
+
 }
 
 
