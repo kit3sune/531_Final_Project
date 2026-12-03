@@ -40,6 +40,23 @@ footer p {
   text-align: center;
 }
 
+/*SKIP TO MAIN*/
+.skip-link {
+  position: absolute; 
+  left: -9999px; 
+  z-index: 999; 
+  padding: 1em;
+  background-color: #674E56;
+  color: #FFFFFF;
+  opacity: 0; 
+}
+
+.skip-link:focus {
+  left: 50%; 
+  transform: translateX(-50%); 
+  opacity: 1; 
+}
+
 
 h1 {
   font-size: 30px;
