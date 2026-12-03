@@ -40,7 +40,7 @@ footer p {
   text-align: center;
 }
 
-/*SKIP TO MAIN*/
+/*SKIP TO MAIN (https://www.a11y-collective.com/blog/skip-to-main-content/)*/
 .skip-link {
   position: absolute; 
   left: -9999px; 
@@ -119,7 +119,7 @@ img {
   margin-bottom: 28px;
 }
 
-
+/* video things were take from my client project */
 .video-wrapper {
     width: 100%;
     aspect-ratio: 16 / 9;
