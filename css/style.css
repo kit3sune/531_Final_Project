@@ -273,23 +273,6 @@ button {
   cursor: url('/images/listen.png'), pointer;
 }
 
-/*scroll containter w3schools (https://www.w3schools.com/howto/howto_css_image_gallery_scroll.asp)*/
-div.scroll-container {
-  background-color: #F7A8C8;
-  overflow-x: auto;
-  overflow-y: hidden;
-  white-space: nowrap;
-  padding: 10px;
-}
-
-div.scroll-container img {
-  display: inline-block;
-  width: 50%;
-  height: auto;
-  padding: 10px;
-  box-sizing: border-box;
-  vertical-align: middle;
-}
 /*confetti effects here (https://medium.com/@aleksej.gudkov/how-to-create-a-confetti-css-animation-a-step-by-step-guide-4ef79bf5ce2e) */
 .confetti-wrapper {
   position: fixed;
@@ -318,7 +301,15 @@ div.scroll-container img {
   opacity: 0.9;
   animation: confetti-fall var(--fall-duration, 4s) linear infinite;
 }
-
+/* taken from (https://www.geeksforgeeks.org/html/how-to-auto-resize-image-in-css-flexbox-layout-and-keeping-aspect-ratio/) */
+.confetti-wrapper img {
+    max-width: 100%;
+    height: auto;
+    /* Maintain aspect ratio */
+    flex: 1 1 auto;
+    /* Allow images to grow and shrink */
+    object-fit: cover;
+}
 
 /* media queries here */
 
